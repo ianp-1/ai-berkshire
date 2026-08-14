@@ -1,0 +1,178 @@
+[
+  {
+    "id": 3,
+    "label": "Revenue - First half 2026",
+    "reported_value": 223.75,
+    "unit": "B",
+    "line_number": 52,
+    "fetched_value": 223.753,
+    "fetched_source": "UNH Q2 2026 earnings release, consolidated statement of operations",
+    "fetched_value2": 223.753,
+    "fetched_source2": "SEC XBRL company facts, Revenues"
+  },
+  {
+    "id": 9,
+    "label": "Net income attributable to UNH - First half 2026",
+    "reported_value": 11.76,
+    "unit": "B",
+    "line_number": 54,
+    "fetched_value": 11.764,
+    "fetched_source": "UNH Q2 2026 earnings release, consolidated statement of operations",
+    "fetched_value2": 11.764,
+    "fetched_source2": "UNH Q2 2026 Form 10-Q"
+  },
+  {
+    "id": 14,
+    "label": "Adjusted EPS - Q2 2025",
+    "reported_value": 4.08,
+    "unit": "",
+    "line_number": 56,
+    "fetched_value": 4.08,
+    "fetched_source": "UNH Q2 2026 earnings release comparative table",
+    "fetched_value2": 4.08,
+    "fetched_source2": "StockAnalysis UNH quarterly financials"
+  },
+  {
+    "id": 19,
+    "label": "Operating cash flow - First half 2026",
+    "reported_value": 19.96,
+    "unit": "B",
+    "line_number": 58,
+    "fetched_value": 19.964,
+    "fetched_source": "UNH Q2 2026 earnings release, cash flow statement",
+    "fetched_value2": 19.964,
+    "fetched_source2": "UNH Q2 2026 Form 10-Q"
+  },
+  {
+    "id": 20,
+    "label": "Free cash flow - First half 2026",
+    "reported_value": 18.4,
+    "unit": "B",
+    "line_number": 59,
+    "fetched_value": 18.402,
+    "fetched_source": "Calculated from UNH Q2 release CFO 19.964 less capex 1.562",
+    "fetched_value2": 18.402,
+    "fetched_source2": "financial_rigor exact-decimal calculation"
+  },
+  {
+    "id": 22,
+    "label": "UnitedHealthcare - Q2 2026 operating income",
+    "reported_value": 3.94,
+    "unit": "B",
+    "line_number": 69,
+    "fetched_value": 3.942,
+    "fetched_source": "UNH Q2 2026 earnings release segment schedule",
+    "fetched_value2": 3.942,
+    "fetched_source2": "UNH Q2 2026 Form 10-Q segment note"
+  },
+  {
+    "id": 37,
+    "label": "Consolidated group - Q2 2026 operating income",
+    "reported_value": 7.99,
+    "unit": "B",
+    "line_number": 74,
+    "fetched_value": 7.991,
+    "fetched_source": "UNH Q2 2026 earnings release consolidated statement",
+    "fetched_value2": 7.991,
+    "fetched_source2": "SEC XBRL company facts, OperatingIncomeLoss"
+  },
+  {
+    "id": 42,
+    "label": "FY2025 attributable net income - Primary source",
+    "reported_value": 12.056,
+    "unit": "B",
+    "line_number": 89,
+    "fetched_value": 12.056,
+    "fetched_source": "UNH 2025 Form 10-K",
+    "fetched_value2": 12.06,
+    "fetched_source2": "StockAnalysis UNH annual financials"
+  },
+  {
+    "id": 46,
+    "label": "June 2026 cash and short-term investments - Independent source",
+    "reported_value": 31.47,
+    "unit": "B",
+    "line_number": 90,
+    "fetched_value": 31.468,
+    "fetched_source": "UNH Q2 2026 earnings release balance sheet",
+    "fetched_value2": 31.47,
+    "fetched_source2": "StockAnalysis UNH balance sheet"
+  },
+  {
+    "id": 60,
+    "label": "Acquisitions - Evidence",
+    "reported_value": 4.84,
+    "unit": "B",
+    "line_number": 199,
+    "fetched_value": 4.84,
+    "fetched_source": "UNH 2025 Form 10-K business combinations note",
+    "fetched_value2": 4.84,
+    "fetched_source2": "SEC-filed UNH 2025 annual financial statements"
+  },
+  {
+    "id": 61,
+    "label": "Portfolio pruning - Evidence parser date false positive",
+    "reported_value": 2025.0,
+    "unit": "",
+    "line_number": 200,
+    "fetched_value": 2025.0,
+    "fetched_source": "Report text denotes fiscal year, not financial value",
+    "fetched_value2": 2025.0,
+    "fetched_source2": "UNH 2025 Form 10-K portfolio actions"
+  },
+  {
+    "id": 66,
+    "label": "Market capitalization - Current value",
+    "reported_value": 361.0,
+    "unit": "B",
+    "line_number": 233,
+    "fetched_value": 361.00367151493,
+    "fetched_source": "financial_rigor: 402.19 times 897,594,847 shares",
+    "fetched_value2": 361.0,
+    "fetched_source2": "StockAnalysis UNH overview at August 11, 2026 close"
+  },
+  {
+    "id": 85,
+    "label": "Bull - Approximate annualized total return including dividends",
+    "reported_value": 14.9,
+    "unit": "%",
+    "line_number": 254,
+    "fetched_value": 14.928468127963,
+    "fetched_source": "financial_rigor exact calculation using 582.70 exit and 27.84 dividends",
+    "fetched_value2": 14.93,
+    "fetched_source2": "independent scenario formula check"
+  },
+  {
+    "id": 81,
+    "label": "Bull - Year 3 EPS",
+    "reported_value": 27.75,
+    "unit": "",
+    "line_number": 254,
+    "fetched_value": 27.75,
+    "fetched_source": "financial_rigor three-scenario output, 19.75 at 12 percent for three years",
+    "fetched_value2": 27.75,
+    "fetched_source2": "independent scenario formula check"
+  },
+  {
+    "id": 86,
+    "label": "Base - EPS CAGR assumption",
+    "reported_value": 8.0,
+    "unit": "%",
+    "line_number": 255,
+    "fetched_value": 8.0,
+    "fetched_source": "Report scenario assumption",
+    "fetched_value2": 8.0,
+    "fetched_source2": "financial_rigor three-scenario input"
+  },
+  {
+    "id": 89,
+    "label": "Base - Year 3 price",
+    "reported_value": 447.8,
+    "unit": "",
+    "line_number": 255,
+    "fetched_value": 447.8,
+    "fetched_source": "financial_rigor three-scenario output, 24.88 EPS at 18 times",
+    "fetched_value2": 447.84,
+    "fetched_source2": "independent scenario formula check"
+  }
+]

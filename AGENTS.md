@@ -41,6 +41,7 @@ validation tools. Keep compatibility with both Claude Code and Codex users.
 
 ## Research Quality Rules
 
+- Write all final reports in English.
 - Before starting any research, run the `date` command to confirm today's
   date. Treat that date as the baseline for "latest" data (prices, market cap,
   most recent filings), and state the data cutoff date in the report header.
