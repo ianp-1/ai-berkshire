@@ -58,6 +58,7 @@ validation tools. Keep compatibility with both Claude Code and Codex users.
 
 ## Editing Rules
 
+- **Always work in a Worktrunk worktree by default** (`wt switch -c <branch>` on macOS/Linux; `git-wt switch -c <branch>` on Windows — never bare `wt` on Windows, which launches Windows Terminal) instead of editing `main` directly; inspect with `wt list` and clean up with `wt remove` / `wt merge` (only edit `main` directly when explicitly asked).
 - Preserve existing report files unless the task specifically asks to change
   them.
 - Keep changes scoped to the requested skill, tool, script, or documentation.
